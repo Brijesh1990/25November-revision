@@ -16,3 +16,8 @@ git add .
 git commit -m "25-11-2025 all data updated"
 git remote add origin https://github.com/Brijesh1990/25November-revision.git
 git push -u origin master
+
+
+How to download backup via commands ..
+
+1: git clone https://github.com/Brijesh1990/25November-revision.git
