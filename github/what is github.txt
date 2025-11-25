@@ -1,0 +1,18 @@
+github is a product of microsoft
+github is a server where we stored our data
+
+create a account on github ...
+
+https://github.com/
+
+1: loin in github 
+2: create repository
+3: https://github.com/Brijesh1990/25November-revision.git
+4: download git software(gitbash)
+5: write all cmd command
+
+git init
+git add .
+git commit -m "25-11-2025 all data updated"
+git remote add origin https://github.com/Brijesh1990/25November-revision.git
+git push -u origin master
